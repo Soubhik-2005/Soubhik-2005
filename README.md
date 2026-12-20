@@ -1,6 +1,6 @@
 Hi 👋, I'm Soubhik Sarkar
 -
-💻 Third-Year Engineering Student | MERN Stack Developer
+💻 Final-Year Engineering Student | MERN Stack Developer
 
 
 👨‍💻 About Me
